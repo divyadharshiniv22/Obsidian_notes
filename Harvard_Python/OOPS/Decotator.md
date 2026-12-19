@@ -1,4 +1,4 @@
-# What is a Decorator?
+	# What is a Decorator?
 
 A **decorator** is a function that **adds extra behavior to another function without changing its original code**.
 
